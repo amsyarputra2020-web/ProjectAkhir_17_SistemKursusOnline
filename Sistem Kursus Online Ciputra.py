@@ -24,8 +24,6 @@ def tambah_bulan(tgl, n):
 def format_tanggal(tgl):
     return f"{tgl.day} {nama_bulan[tgl.month - 1]} {tgl.year}"
 
-
-# Setiap pelajaran memiliki ID, nama, harga per bulan, dan bidang.
 pelajaran = {
     1: ("Fisika", 150000, "IPA"),
     2: ("Kimia", 150000, "IPA"),
